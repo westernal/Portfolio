@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useEffect, useState } from "react";
 import { testimonials } from "../../../data/testimonials";
+import { profile } from "../../../data/profile";
 import Carousel from "react-multi-carousel";
 import "react-multi-carousel/lib/styles.css";
 
@@ -12,6 +13,10 @@ const responsive = {
   mobile: { breakpoint: { max: 700, min: 0 }, items: 1 },
 };
 
+/**
+ * Every recommendation, the pinned ones included: an excerpt of those sits under
+ * its role in Experience, and this is where the full text lives.
+ */
 const Testimonials = () => {
   /** Set by the toggle below, and by the OS reduced-motion setting. */
   const [paused, setPaused] = useState(false);
@@ -36,8 +41,8 @@ const Testimonials = () => {
       <h3 className="subheading">
         What people I&apos;ve worked with say
         <span className="subheading-note">
-          {testimonials.length} recommendations from CEOs, designers and
-          engineers
+          {testimonials.length} recommendations from leadership, engineering,
+          design and QA
         </span>
       </h3>
 
@@ -74,7 +79,9 @@ const Testimonials = () => {
                 </div>
                 <div>
                   <p className="testimonial-name">{item.name}</p>
-                  <p className="testimonial-role">{item.role}</p>
+                  <p className="testimonial-role">
+                    {item.role}, {item.company}
+                  </p>
                 </div>
               </figcaption>
             </figure>
@@ -92,6 +99,19 @@ const Testimonials = () => {
         <span aria-hidden="true">{paused ? "▶" : "❚❚"}</span>
         {paused ? "Play recommendations" : "Pause recommendations"}
       </button>
+
+      <div className="section-cta">
+        <a
+          href={`${profile.links.linkedin}details/recommendations/`}
+          target="_blank"
+          rel="noreferrer"
+          className="btn btn-ghost"
+          data-track="linkedin_opened"
+          data-track-location="recommendations"
+        >
+          Recommendations on LinkedIn<span aria-hidden="true"> ↗</span>
+        </a>
+      </div>
     </section>
   );
 };

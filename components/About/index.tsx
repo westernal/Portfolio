@@ -24,10 +24,7 @@ const About = () => {
             a high-traffic insurance marketplace in Next.js.
           </p>
           <p>
-            I&apos;m comfortable past the browser too — Node, Express, MongoDB,
-            Docker — which mostly means I can have a useful argument with a
-            backend engineer instead of just filing a ticket. I write up what I
-            learn on{" "}
+            I write up what I learn on{" "}
             <a
               href={profile.links.devto}
               target="_blank"
@@ -36,8 +33,7 @@ const About = () => {
             >
               dev.to
             </a>
-            , and I built a music-first social network on evenings and weekends
-            because I wanted to see if I could.
+            .
           </p>
 
           <div className="about-actions">

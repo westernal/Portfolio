@@ -1196,6 +1196,47 @@ ol {
   background: var(--text-muted);
 }
 
+/* Set apart from the bullets by a rail and a surface, so it can't be read as
+   one more claim of his own: these are someone else's words. */
+.timeline-quote {
+  margin: 1.25rem 0 0;
+  padding: 1rem 1.25rem;
+  border-left: 2px solid var(--line-strong);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  background: var(--surface);
+}
+
+.timeline-quote blockquote {
+  margin: 0;
+}
+
+.timeline-quote p {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: var(--text);
+}
+
+.timeline-quote figcaption {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 0.85rem;
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+}
+
+.timeline-quote img {
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+.timeline-quote-name {
+  font-weight: 600;
+  color: var(--text-strong);
+}
+
 /* ---------------------------------------------------------------- about -- */
 
 .about-grid {
@@ -1307,6 +1348,9 @@ ol {
   margin: 0.15rem 0 0;
   font-size: 0.8125rem;
   color: var(--text-muted);
+  /* "Frontend Developer, Silver Brain AI" overflows a phone-width card, and an
+     unbalanced wrap strands "AI" on a line of its own. */
+  text-wrap: balance;
 }
 
 .react-multi-carousel-list {

@@ -99,11 +99,6 @@ export const skills: Skill[] = [
     link: "https://jestjs.io/",
   },
   {
-    name: "Bootstrap",
-    src: "/Images/bootstrap.svg",
-    link: "https://getbootstrap.com/",
-  },
-  {
     name: "Tailwind",
     src: "/Images/tailwind-svgrepo-com.svg",
     link: "https://tailwindcss.com/",

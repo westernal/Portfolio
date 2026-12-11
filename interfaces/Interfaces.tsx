@@ -58,5 +58,13 @@ export interface Testimonial {
   name: string;
   avatar: string;
   role: string;
+  /** Where they worked together. A bare title can't be checked; a title at a company can. */
+  company: string;
   description: string;
+  /**
+   * Also shows an excerpt under one role in Experience; the full text stays in
+   * the carousel. `excerpt` must appear in `description` word for word, or the
+   * build fails.
+   */
+  pinnedTo?: { jobId: number; excerpt: string };
 }
