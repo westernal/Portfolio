@@ -29,7 +29,7 @@ export const profile = {
 
   /** Flip `open` to false and the availability pill disappears everywhere. */
   availability: {
-    open: false,
+    open: true,
     label: "Open to Senior & Lead Frontend roles",
     detail: "Remote or relocation",
   },
