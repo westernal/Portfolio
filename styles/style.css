@@ -975,10 +975,6 @@ ol {
   color: var(--text-muted);
 }
 
-.hero-meta-sep {
-  opacity: 0.5;
-}
-
 .hero-socials {
   justify-content: center;
 }

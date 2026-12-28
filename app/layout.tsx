@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     "React developer",
     "Next.js developer",
     "TypeScript",
-    "remote frontend developer",
+    "frontend developer Tehran",
   ],
   authors: [{ name: profile.name, url: profile.siteUrl }],
   creator: profile.name,

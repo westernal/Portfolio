@@ -25,7 +25,6 @@ export const profile = {
 
   location: "Tehran, Iran",
   timezone: "GMT+3:30",
-  timezoneNote: "Full overlap with European working hours",
 
   /** Flip `open` to false and the availability pill disappears everywhere. */
   availability: {

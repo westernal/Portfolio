@@ -51,10 +51,6 @@ const HomePage = () => {
           <span>
             {profile.location} · {profile.timezone}
           </span>
-          <span className="hero-meta-sep" aria-hidden="true">
-            ·
-          </span>
-          <span>{profile.timezoneNote}</span>
         </div>
 
         <SocialIcons className="hero-socials" />

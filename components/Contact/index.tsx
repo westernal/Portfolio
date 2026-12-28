@@ -38,7 +38,7 @@ const Socials = () => {
           </a>
 
           <p className="contact-meta">
-            {profile.location} · {profile.timezone} — {profile.timezoneNote}
+            {profile.location} · {profile.timezone}
           </p>
 
           <SocialIcons className="contact-socials" />
