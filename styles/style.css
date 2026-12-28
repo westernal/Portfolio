@@ -1171,6 +1171,23 @@ ol {
   color: var(--text);
 }
 
+.timeline-company a {
+  color: var(--text-strong);
+  font-weight: 500;
+  border-bottom: 1px solid var(--line-strong);
+  transition: border-color 0.2s ease;
+}
+
+.timeline-company a:hover {
+  border-color: var(--text-strong);
+}
+
+.timeline-about {
+  margin: 0.4rem 0 0;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
 .timeline-highlights {
   margin: 1rem 0 1.1rem;
   display: grid;
@@ -1183,6 +1200,12 @@ ol {
   font-size: 0.9375rem;
   line-height: 1.6;
   color: var(--text);
+}
+
+.timeline-highlights strong,
+.resume-highlights strong {
+  font-weight: 600;
+  color: var(--text-strong);
 }
 
 .timeline-highlights li::before {
@@ -1782,6 +1805,19 @@ ol {
   margin: 0.2rem 0 0.6rem;
 }
 
+.resume-job-about {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin: -0.35rem 0 0.6rem;
+}
+
+.resume-job-about a {
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--line-strong);
+}
+
 .resume-highlights {
   margin: 0;
   padding-left: 1.1rem;
@@ -1861,6 +1897,7 @@ ol {
 
   .resume-name,
   .resume-job-title,
+  .resume-highlights strong,
   .resume-skill-row dt {
     color: #000000 !important;
   }
@@ -1877,6 +1914,8 @@ ol {
   .resume-contact a,
   .resume-updated,
   .resume-job-meta,
+  .resume-job-about,
+  .resume-job-about a,
   .resume-job-stack,
   .resume-section h2 {
     color: #444444 !important;

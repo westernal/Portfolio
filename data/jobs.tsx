@@ -5,29 +5,66 @@ export const jobs: Job[] = [
     id: 4,
     title: "Senior Frontend Developer",
     company: "Bime Bazar",
+    about: "Online insurance marketplace with 10M+ policies issued",
+    url: "https://bimebazar.com",
     location: "Tehran, Iran",
     duration: { from: "01/2025", to: "Now" },
     highlights: [
-      "Rebuilt the front end of a high-traffic insurance comparison marketplace from scratch in Next.js, replacing the legacy stack with no loss of service.",
-      "Set the architecture, code structure and performance budget the new codebase is built on.",
-      "Own the public-facing experience end to end, from quote comparison flows to checkout.",
-      "Built the internal backoffice that operations, finance and logistics run on — task queues, orders, endorsements, wallet management and shipment tracking — in React Router 7 with role-based access.",
+      {
+        label: "Customer website",
+        text: "Rebuilt it from scratch in Next.js as the main developer in a team of five: price comparison, checkout, order tracking and customer accounts. It replaced the old site in December 2026.",
+      },
+      {
+        label: "Back office",
+        text: "Built the internal tool that operations, finance and logistics staff use for orders, payments and deliveries, as its main developer.",
+      },
+      {
+        label: "Internal platform",
+        text: "Designed the architecture that will bring every team's internal tools into one place: micro-frontends with Module Federation, so five teams can release without waiting for each other. Adopted in December 2026; now building it.",
+      },
+      {
+        label: "Speed",
+        text: "The car insurance form shows its main content in 1.0 s on desktop, down from 1.7 s on the old site, with 26% less JavaScript. Also cut render-blocking CSS on the checkout pages by 87%.",
+      },
+      {
+        label: "Architecture",
+        text: "Set up the monorepo, a design system of 30+ components, and multi-step purchase forms that keep the customer's progress after a refresh.",
+      },
+      {
+        label: "Testing",
+        text: "Took unit test coverage from under 1% to 51% in 16 days with the team, and cut end-to-end test runs from about 40 minutes to 15 or less.",
+      },
     ],
-    stack: ["Next.js", "React Router 7", "TypeScript", "React", "SSR"],
+    stack: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "React Router 7",
+      "Module Federation",
+      "XState",
+      "Tailwind CSS",
+      "Vitest",
+      "Playwright",
+    ],
     companyLogo: { url: "/Images/bimebazar.png", width: 55, height: 67 },
   },
   {
     id: 3,
     title: "Frontend Team Lead",
     company: "Silver Brain AI AG",
-    location: "Zug, Switzerland",
+    location: "Zug, Switzerland (remote)",
     duration: { from: "11/2023", to: "08/2024" },
     badge: "Promotion",
     highlights: [
-      "Led frontend delivery for Celsius, an LLM production-pipeline management platform, from architecture through launch.",
-      "Owned a large frontend codebase across multiple products, setting the review standards that kept technical debt down.",
-      "Improved application response time through caching strategy and rendering work.",
-      "Mentored developers and interns in Next.js, lifting the team's throughput.",
+      {
+        text: "Led the frontend of Celsius, a platform for managing LLM production pipelines, from architecture to launch.",
+      },
+      {
+        text: "Set the code review standard across several products, and mentored developers and interns.",
+      },
+      {
+        text: "Made the app respond faster through better caching and rendering.",
+      },
     ],
     stack: ["Next.js", "TypeScript", "TanStack Query", "Sentry"],
     companyLogo: { url: "/Images/SB-silver.svg", width: 58, height: 60 },
@@ -36,13 +73,14 @@ export const jobs: Job[] = [
     id: 2,
     title: "Frontend Developer",
     company: "Silver Brain AI AG",
-    location: "Zug, Switzerland",
+    location: "Zug, Switzerland (remote)",
     duration: { from: "07/2023", to: "11/2023" },
     highlights: [
-      "Promoted to Frontend Team Lead after four months.",
-      "Cut time-to-interactive with code splitting and lazy loading.",
-      "Restructured the codebase, reducing complexity and making it safe for a growing team to work in.",
-      "Found and fixed the memory leaks behind recurring crashes, stabilising the app.",
+      { text: "Promoted to Frontend Team Lead after four months." },
+      { text: "Found and fixed the memory leaks behind recurring crashes." },
+      {
+        text: "Restructured the codebase so a growing team could work in it safely, and cut load time with code splitting.",
+      },
     ],
     stack: ["React", "Next.js", "TypeScript", "Jest"],
     companyLogo: { url: "/Images/SB-silver.svg", width: 58, height: 60 },
@@ -51,12 +89,15 @@ export const jobs: Job[] = [
     id: 1,
     title: "Frontend Engineer",
     company: "Restarone Solutions Inc.",
-    location: "Toronto, Canada",
+    location: "Toronto, Canada (remote)",
     duration: { from: "09/2022", to: "12/2022" },
     highlights: [
-      "Shipped websites, landing pages and mobile apps end to end for products with a real user base.",
-      "Reduced page load time through asset, image and rendering optimisation.",
-      "Turned UX and business requirements directly into production code with the design team.",
+      {
+        text: "Shipped websites, landing pages and mobile apps from concept to release.",
+      },
+      {
+        text: "Cut page load times through image, asset and rendering work.",
+      },
     ],
     stack: ["React", "JavaScript", "REST API"],
     companyLogo: {
@@ -73,10 +114,12 @@ export const jobs: Job[] = [
     location: "Tehran, Iran",
     duration: { from: "01/2020", to: "11/2021" },
     highlights: [
-      "Joined as an intern and moved to full-time frontend developer within three months.",
-      "Shipped PWAs across client sites, growing both users and mobile conversions.",
-      "Moved all output to a responsive, mobile-first standard, growing mobile traffic.",
-      "Applied SEO fundamentals that lifted organic traffic and conversions.",
+      {
+        text: "Joined as an intern and became a full-time developer within three months.",
+      },
+      {
+        text: "Built responsive websites and progressive web apps for clients.",
+      },
     ],
     stack: ["JavaScript", "React", "PWA", "SEO"],
     companyLogo: { url: "/Images/logo.svg", width: 66, height: 55 },

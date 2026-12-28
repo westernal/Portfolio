@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<!-- Source of "public/Ali Navidi Resume.pdf". Print it from Chrome on A4 with no headers or footers; the fonts need a connection. It has to stay on one page: cut words, not the type size. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ali Navidi, Senior Frontend Engineer</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Orbitron:wght@700&display=block">
+<style>
+@page { size: A4; margin: 12mm 15mm 11mm; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font: 8.8pt/1.47 Montserrat, Calibri, sans-serif; color: #26262b; font-variant-ligatures: none; }
+a { color: inherit; text-decoration: none; }
+h1 { font: 700 23pt/1.1 Orbitron, Montserrat, sans-serif; color: #111113; }
+.role { font-size: 11.5pt; font-weight: 500; color: #111113; margin-top: 3pt; }
+.contact { margin-top: 5pt; font-size: 8.4pt; color: #3f3f46; }
+.contact span { color: #a1a1aa; padding: 0 4pt; }
+h2 { font-size: 8.2pt; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: #111113; border-bottom: .75pt solid #111113; padding-bottom: 2.5pt; margin: 12pt 0 6.5pt; break-after: avoid; }
+.job { margin-bottom: 8.5pt; break-inside: avoid; }
+.head { display: flex; justify-content: space-between; gap: 12pt; }
+h3 { font-size: 9.8pt; font-weight: 700; color: #111113; }
+h3 span { font-size: 8.4pt; font-weight: 400; color: #52525b; }
+.date { font-size: 8.4pt; font-weight: 500; color: #3f3f46; white-space: nowrap; padding-top: 1pt; }
+.about { font-size: 8.4pt; color: #52525b; }
+ul { padding-left: 11pt; margin-top: 3pt; }
+li { margin-top: 2.2pt; padding-left: 1pt; }
+li::marker { color: #71717a; }
+strong { font-weight: 600; color: #111113; }
+.nb { white-space: nowrap; }
+.skills { display: grid; grid-template-columns: 82pt 1fr; gap: 2pt 8pt; }
+.skills dt { font-weight: 600; color: #111113; }
+</style>
+</head>
+<body>
+<h1>Ali Navidi</h1>
+<p class="role">Senior Frontend Engineer</p>
+<p class="contact">Tehran, Iran (GMT+3:30)<span>|</span>+98 933 966 8289<span>|</span><a href="mailto:aliinavidi1379@gmail.com">aliinavidi1379@gmail.com</a><br><a href="https://www.alinavidi.dev/">alinavidi.dev</a><span>|</span><a href="https://www.linkedin.com/in/ali-navidi/">linkedin.com/in/ali-navidi</a><span>|</span><a href="https://github.com/westernal">github.com/westernal</a><span>|</span><a href="https://dev.to/westernal">dev.to/westernal</a></p>
+
+<h2>Summary</h2>
+<p>Senior frontend engineer with 5+ years of experience, working in React, Next.js and TypeScript. Main developer of an insurance marketplace's new website and back office, now building the platform for all its internal tools. Before that, led the frontend of a Swiss AI startup's LLM platform from architecture to launch.</p>
+
+<h2>Experience</h2>
+<div class="job">
+<div class="head"><h3>Senior Frontend Developer, Bime Bazar</h3><p class="date">01/2025 – Present</p></div>
+<p class="about">Online insurance marketplace with 10M+ policies issued | <a href="https://bimebazar.com">bimebazar.com</a> | Tehran, Iran</p>
+<ul>
+<li><strong>Customer website.</strong> Rebuilt it from scratch in Next.js as the main developer in a team of five: price comparison, checkout, order tracking and customer accounts. It replaced the old site in December 2026.</li>
+<li><strong>Back office.</strong> Built the internal tool that operations, finance and logistics staff use for orders, payments and deliveries, as its main developer.</li>
+<li><strong>Internal platform.</strong> Designed the architecture that will bring every team's internal tools into one place: <span class="nb">micro-frontends</span> with Module Federation, so five teams can release without waiting for each other. Adopted in December 2026; now building it.</li>
+<li><strong>Speed.</strong> The car insurance form shows its main content in 1.0 s on desktop, down from 1.7 s on the old site, with 26% less JavaScript. Also cut render-blocking CSS on the checkout pages by 87%.</li>
+<li><strong>Architecture.</strong> Set up the monorepo, a design system of 30+ components, and multi-step purchase forms that keep the customer's progress after a refresh.</li>
+<li><strong>Testing.</strong> Took unit test coverage from under 1% to 51% in 16 days with the team, and cut end-to-end test runs from about 40 minutes to 15 or less.</li>
+</ul>
+</div>
+<div class="job">
+<div class="head"><h3>Frontend Team Lead, Silver Brain AI AG</h3><p class="date">07/2023 – 08/2024</p></div>
+<p class="about">Swiss AI startup | Zug, Switzerland (remote) | Joined as Frontend Developer, promoted to Team Lead in 11/2023</p>
+<ul>
+<li>Led the frontend of Celsius, a platform for managing LLM production pipelines, from architecture to launch.</li>
+<li>Set the code review standard across several products, and mentored developers and interns.</li>
+<li>Fixed the memory leaks behind recurring crashes, and made the app faster with code splitting, caching and rendering work.</li>
+</ul>
+</div>
+<div class="job">
+<div class="head"><h3>Frontend Engineer, Restarone Solutions Inc. <span>| Toronto, Canada (remote)</span></h3><p class="date">09/2022 – 12/2022</p></div>
+<ul>
+<li>Shipped websites, landing pages and mobile apps from concept to release, and cut their page load times.</li>
+</ul>
+</div>
+<div class="job">
+<div class="head"><h3>Frontend Developer, Oben Origin Co. <span>| Tehran, Iran</span></h3><p class="date">01/2020 – 11/2021</p></div>
+<ul>
+<li>Joined as an intern and became a full-time developer within three months. Built responsive websites and progressive web apps for clients.</li>
+</ul>
+</div>
+
+<h2>Skills</h2>
+<dl class="skills">
+<dt>Languages</dt><dd>TypeScript, JavaScript, HTML, CSS</dd>
+<dt>Frameworks &amp; UI</dt><dd>React, Next.js, React Router, Tailwind CSS, Sass, Styled Components, Storybook</dd>
+<dt>Architecture</dt><dd>Micro-frontends (Module Federation), design systems, monorepos, state machines</dd>
+<dt>State &amp; data</dt><dd>Zustand, XState, Redux Toolkit, TanStack Query, SWR, React Hook Form, Zod, REST, WebSocket</dd>
+<dt>Testing</dt><dd>Vitest, Jest, Playwright, Cypress</dd>
+<dt>Build &amp; delivery</dt><dd>Vite, Webpack, Turborepo, GitLab CI/CD, Docker, Lighthouse CI, Sentry, PostHog</dd>
+</dl>
+
+<h2>Education</h2>
+<div class="head"><h3>B.Sc. Computer Engineering, Noshirvani University of Technology, Babol</h3><p class="date">10/2018 – 02/2023</p></div>
+<p>Teaching assistant for Computer Architecture and Programming Language Design.</p>
+</body>
+</html>

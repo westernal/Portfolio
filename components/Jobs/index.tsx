@@ -10,7 +10,7 @@ const Jobs = () => {
       <Heading
         text="Experience"
         eyebrow="Where I've worked"
-        lead="Five roles across Iran, Switzerland and Canada — with what actually changed in each."
+        lead="What I built, and what changed because of it."
       />
 
       {/* Staggered, but capped at the fourth row: past that the last entry would
@@ -52,12 +52,25 @@ const Jobs = () => {
                 </div>
 
                 <p className="timeline-company">
-                  {job.company} · {job.location}
+                  {job.url ? (
+                    <a href={job.url} target="_blank" rel="noreferrer">
+                      {job.company}
+                      <span aria-hidden="true"> ↗</span>
+                    </a>
+                  ) : (
+                    job.company
+                  )}{" "}
+                  · {job.location}
                 </p>
 
+                {job.about && <p className="timeline-about">{job.about}</p>}
+
                 <ul className="timeline-highlights">
-                  {job.highlights.map((highlight) => (
-                    <li key={highlight}>{highlight}</li>
+                  {job.highlights.map(({ label, text }) => (
+                    <li key={text}>
+                      {label && <strong>{label}. </strong>}
+                      {text}
+                    </li>
                   ))}
                 </ul>
 

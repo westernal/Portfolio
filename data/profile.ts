@@ -17,11 +17,11 @@ export const profile = {
 
   /** The one line that has to do the work in the first three seconds. */
   headline:
-    "I build fast, accessible React and Next.js products — and lead the teams that ship them.",
+    "I build fast, accessible React and Next.js products, and lead the teams that ship them.",
 
   /** Supporting line. Concrete, not adjectives. */
   subheadline:
-    "5+ years across AI, insurance and regulatory SaaS — from a solo build to leading frontend for a Swiss AI startup.",
+    "5+ years across AI and insurance. I led frontend at a Swiss AI startup, then rebuilt an insurance marketplace from scratch as its main developer.",
 
   location: "Tehran, Iran",
   timezone: "GMT+3:30",
@@ -40,9 +40,7 @@ export const profile = {
     institution: "Noshirvani University of Technology, Babol",
     years: "10/2018 – 02/2023",
     notes: [
-      "Active member of the IEEE community.",
-      "Teaching assistant for Computer Architecture, two semesters.",
-      "Teaching assistant for Programming Language Design, one semester.",
+      "Teaching assistant for Computer Architecture and Programming Language Design.",
     ],
   },
 
@@ -73,8 +71,8 @@ export const stats = [
     label: "Years shipping production frontends",
   },
   {
-    value: "5",
-    label: "Roles across Iran, Switzerland and Canada",
+    value: "10M+",
+    label: "Policies issued by Bime Bazar, whose website I rebuilt",
   },
   {
     value: "2",

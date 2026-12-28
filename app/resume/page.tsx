@@ -8,7 +8,7 @@ import { buildDateISO, buildMonth } from "../../functions/buildDate";
 
 export const dynamic = "force-static";
 
-const description = `The full résumé of ${profile.name}, ${profile.role} in ${profile.location} — ${profile.yearsExperience}+ years across AI, insurance and regulatory SaaS.`;
+const description = `The full résumé of ${profile.name}, ${profile.role} in ${profile.location} — ${profile.yearsExperience}+ years across AI and insurance.`;
 
 export const metadata: Metadata = {
   title: `Résumé — ${profile.name}`,
@@ -108,9 +108,26 @@ const ResumePage = () => {
                   {job.location} · {job.duration.from} — {job.duration.to}
                 </p>
 
+                {job.about && (
+                  <p className="resume-job-about">
+                    {job.about}
+                    {job.url && (
+                      <>
+                        {" · "}
+                        <a href={job.url} target="_blank" rel="noreferrer">
+                          {linkLabel(job.url)}
+                        </a>
+                      </>
+                    )}
+                  </p>
+                )}
+
                 <ul className="resume-highlights">
-                  {job.highlights.map((highlight) => (
-                    <li key={highlight}>{highlight}</li>
+                  {job.highlights.map(({ label, text }) => (
+                    <li key={text}>
+                      {label && <strong>{label}. </strong>}
+                      {text}
+                    </li>
                   ))}
                 </ul>
 
