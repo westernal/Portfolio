@@ -18,12 +18,12 @@ const About = () => {
           </p>
           <p>
             In {profile.yearsExperience}+ years I&apos;ve gone from intern to
-            team lead. At a Swiss AI startup I led the frontend: owning the
-            codebase, setting the review bar and mentoring the developers
-            working in it. At Bime Bazar I rebuilt the website customers buy
-            insurance on, and the back office its staff work in. Now I&apos;m
-            building the platform that brings the company&apos;s internal tools
-            together.
+            team lead. At a Swiss AI startup I led five people and the frontend:
+            owning the codebase, setting the review bar and mentoring the
+            developers working in it. At Bime Bazar I rebuilt the website
+            customers buy insurance on, and the back office its staff work in.
+            Now I&apos;m building the platform that brings the company&apos;s
+            internal tools together.
           </p>
           <p>
             I write up what I learn on{" "}

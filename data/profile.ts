@@ -21,7 +21,7 @@ export const profile = {
 
   /** Supporting line. Concrete, not adjectives. */
   subheadline:
-    "5+ years across AI and insurance. I led frontend at a Swiss AI startup, then rebuilt an insurance marketplace from scratch as its main developer.",
+    "5+ years across AI and insurance. I led five people at a Swiss AI startup, then rebuilt an insurance marketplace from scratch as its main developer.",
 
   location: "Tehran, Iran",
   timezone: "GMT+3:30",
@@ -42,6 +42,11 @@ export const profile = {
       "Teaching assistant for Computer Architecture and Programming Language Design.",
     ],
   },
+
+  spokenLanguages: [
+    "English (professional working proficiency)",
+    "Persian (native)",
+  ],
 
   email: "aliinavidi1379@gmail.com",
   resume: "/Ali Navidi Resume.pdf",

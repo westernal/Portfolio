@@ -60,7 +60,7 @@ export const jobs: Job[] = [
         text: "Led the frontend of Celsius, a platform for managing LLM production pipelines, from architecture to launch.",
       },
       {
-        text: "Set the code review standard across several products, and mentored developers and interns.",
+        text: "Led five people: set the code review standard across several products, and mentored developers and interns.",
       },
       {
         text: "Made the app respond faster through better caching and rendering.",

@@ -150,6 +150,10 @@ const ResumePage = () => {
                 <dd>{group.items.join(", ")}</dd>
               </div>
             ))}
+            <div className="resume-skill-row">
+              <dt>Spoken languages</dt>
+              <dd>{profile.spokenLanguages.join(", ")}</dd>
+            </div>
           </dl>
         </section>
 
