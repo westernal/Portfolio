@@ -31,7 +31,7 @@ export const profile = {
   availability: {
     open: true,
     label: "Open to Senior & Lead Frontend roles",
-    detail: "Remote or relocation",
+    detail: "In-office in Tehran",
   },
 
   /** Read off the PDF résumé in /public, so the two can't disagree. */
